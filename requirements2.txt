@@ -1,0 +1,14 @@
+gradio
+groq
+easyocr
+pillow
+openai-whisper
+geopy
+requests
+deep-translator
+langdetect
+torch
+torchvision
+torchaudio
+numpy
+opencv-python
